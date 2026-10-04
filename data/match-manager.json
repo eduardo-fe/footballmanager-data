@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "updatedAt": 1790427770256,
+  "updatedAt": 1791026904933,
   "roster": [
     {
       "id": "q7km4orc",
@@ -86,20 +86,25 @@
       "id": "b3qo3237",
       "name": "Isi H",
       "num": ""
+    },
+    {
+      "id": "pxs260a1",
+      "name": "Sophie",
+      "num": ""
     }
   ],
   "day": {
-    "opp": "Alti Girls",
-    "date": "2026-09-26",
+    "opp": "Oldham cup",
+    "date": "2026-10-04",
     "halfMins": 35,
     "size": 11,
     "avail": [
+      "q7km4orc",
       "94y3mhtl",
       "3zdvqr1u",
       "xixuor3i",
       "2y9xae95",
       "so3amows",
-      "fen95107",
       "o67fogvg",
       "8en5sdxw",
       "69mrpftg",
@@ -110,7 +115,8 @@
       "8va97bh4",
       "y7tpxmie",
       "b3qo3237",
-      "q7km4orc"
+      "pxs260a1",
+      "fen95107"
     ]
   },
   "strategies": [
@@ -122,27 +128,27 @@
           "id": "edjbduiy",
           "label": "Part 1",
           "start": 0,
-          "formation": "Jez’s Starting",
+          "formation": "4-1-4-1",
           "slots": [
             "2y9xae95",
             "jhkp6615",
-            "69mrpftg",
+            "pxs260a1",
             "atm9pv3u",
-            "txcwtb29",
-            "y7tpxmie",
-            "53nyql1t",
-            "8en5sdxw",
+            "69mrpftg",
+            "8va97bh4",
+            "o67fogvg",
             "3zdvqr1u",
-            "b3qo3237",
+            "y7tpxmie",
+            "94y3mhtl",
             "q7km4orc"
           ],
-          "note": "Flank (Isi and Victoria)\nEva support sides \nCharlotte mist track quickly and so must Isi\nDoes Pippa play central defender instead "
+          "note": ""
         },
         {
           "id": "rtwrowel",
           "label": "Part 2",
           "start": 18,
-          "formation": "Jez’s Starting",
+          "formation": "4-1-4-1",
           "slots": [
             "2y9xae95",
             "jhkp6615",
@@ -151,32 +157,32 @@
             "txcwtb29",
             "y7tpxmie",
             "53nyql1t",
-            "8en5sdxw",
             "3zdvqr1u",
+            "8en5sdxw",
             "fen95107",
             "q7km4orc"
           ],
-          "note": "Isi can relax Charlotte cant"
+          "note": ""
         },
         {
           "id": "swnbuuag",
           "label": "Part 3",
           "start": 35,
-          "formation": "4-4-2",
+          "formation": "4-1-4-1",
           "slots": [
             "2y9xae95",
             "jhkp6615",
             "69mrpftg",
             "atm9pv3u",
             "txcwtb29",
-            "8va97bh4",
             "y7tpxmie",
+            "8va97bh4",
             "3zdvqr1u",
-            "fen95107",
             "o67fogvg",
+            "fen95107",
             "so3amows"
           ],
-          "note": "Team carries on\nIsi to watch her left now more closely\nRosie use speed and strength to cut across"
+          "note": ""
         },
         {
           "id": "wthgnb1v",
@@ -189,142 +195,11 @@
             "94y3mhtl",
             "atm9pv3u",
             "txcwtb29",
-            "8va97bh4",
-            "y7tpxmie",
+            "xixuor3i",
+            "3zdvqr1u",
             "o67fogvg",
-            "xixuor3i",
+            "fen95107",
             "q7km4orc",
-            "so3amows"
-          ],
-          "note": ""
-        }
-      ],
-      "jobs": [
-        {
-          "id": "axxpx3f5",
-          "text": "Tracking",
-          "pid": "8en5sdxw",
-          "part": "edjbduiy",
-          "done": false
-        },
-        {
-          "id": "sxi09kn0",
-          "text": "Tracking",
-          "pid": "8en5sdxw",
-          "part": "rtwrowel",
-          "done": false
-        },
-        {
-          "id": "65di5z2k",
-          "text": "Support flank",
-          "pid": "3zdvqr1u",
-          "part": "edjbduiy",
-          "done": false
-        },
-        {
-          "id": "qf8ziiwj",
-          "text": "Watch left",
-          "pid": "y7tpxmie",
-          "part": "swnbuuag",
-          "done": false
-        },
-        {
-          "id": "naeozt0v",
-          "text": "Defensive shape What happens when Eva moves forward",
-          "pid": "",
-          "part": "all",
-          "done": true
-        },
-        {
-          "id": "5jyue131",
-          "text": "Move forward conservatively",
-          "pid": "atm9pv3u",
-          "part": "all",
-          "done": false
-        }
-      ],
-      "notes": "* Watch Rita: position, movement, pace, dribbling, passing, and how dangerous she actually is.\n* Do NOT immediately man-mark Rita. See what happens naturally first.\n* Watch defensive shape: are Pippa–CBs–Polly staying reasonably connected?\n* Watch the far-side full-back: does she stay wide or get sucked towards the ball?\n* Watch the gap between defence and midfield.\n* Watch what happens in the first 3–5 seconds after we lose the ball.\n* Watch for the girls bunching around the ball.\n* Note whether players away from the ball stay in useful positions.\n* In Parts 1–2, assess how well the 4-3-3 shape works against a stronger team.\n* At 35’, specifically compare the 4-4-2 with the earlier shape.\n* In the 4-4-2, watch whether LM/RM stay wide and whether the two CMs separate naturally.\n* Watch whether the two strikers create problems for Alti or simply occupy the same space.\n* Watch Lyla’s movement without the ball: pressing, runs, positioning, and whether she gets isolated.\n* Compare Alice + Leontine together with Lyla playing as the lone striker.\n* Watch Victoria: is she connecting the team or following the ball?\n* Watch Isi at DM, then compare her effectiveness after moving to CM.\n* Watch Martha S beyond saves: communication, distribution, decisions, and confidence.\n* Don’t panic and change things just because Alti cause problems. Let the problems reveal themselves.\n* Record quick + / 0 / − for each period: defensive shape, bunching, midfield control, attacking threat.\n* At half-time, note the 2–3 biggest problems rather than trying to fix everything.\n* After the game: identify what worked, what broke down, and what the 4-4-2 changed.\n* Most important: find out exactly how good Alti are and what makes them difficult."
-    },
-    {
-      "id": "q24x8pa5",
-      "name": "Plan B",
-      "periods": [
-        {
-          "id": "r468bkqe",
-          "label": "Part 1",
-          "start": 0,
-          "formation": "4-4-2",
-          "slots": [
-            "2y9xae95",
-            "jhkp6615",
-            "69mrpftg",
-            "atm9pv3u",
-            "txcwtb29",
-            "b3qo3237",
-            "y7tpxmie",
-            "8en5sdxw",
-            "fen95107",
-            "3zdvqr1u",
-            "o67fogvg"
-          ],
-          "note": ""
-        },
-        {
-          "id": "bpszsgju",
-          "label": "Part 2",
-          "start": 18,
-          "formation": "4-4-2",
-          "slots": [
-            "2y9xae95",
-            "jhkp6615",
-            "94y3mhtl",
-            "atm9pv3u",
-            "txcwtb29",
-            "53nyql1t",
-            "y7tpxmie",
-            "8en5sdxw",
-            "fen95107",
-            "3zdvqr1u",
-            "o67fogvg"
-          ],
-          "note": ""
-        },
-        {
-          "id": "jsnc88ll",
-          "label": "Part 3",
-          "start": 35,
-          "formation": "4-4-2",
-          "slots": [
-            "2y9xae95",
-            "jhkp6615",
-            "69mrpftg",
-            "atm9pv3u",
-            "txcwtb29",
-            "xixuor3i",
-            "y7tpxmie",
-            "8va97bh4",
-            "fen95107",
-            "3zdvqr1u",
-            "so3amows"
-          ],
-          "note": ""
-        },
-        {
-          "id": "cm8oo5a8",
-          "label": "Part 4",
-          "start": 53,
-          "formation": "4-4-2",
-          "slots": [
-            "2y9xae95",
-            "txcwtb29",
-            "94y3mhtl",
-            "jhkp6615",
-            "atm9pv3u",
-            "53nyql1t",
-            "y7tpxmie",
-            "8va97bh4",
-            "fen95107",
-            "3zdvqr1u",
             "so3amows"
           ],
           "note": ""
@@ -334,86 +209,86 @@
       "notes": ""
     },
     {
-      "id": "y492o0u8",
-      "name": "Plan C",
+      "id": "c3hh6h4h",
+      "name": "Plan B",
       "periods": [
         {
-          "id": "4kfwfd8p",
+          "id": "uwyp4a86",
           "label": "Part 1",
           "start": 0,
           "formation": "4-4-2",
           "slots": [
-            "so3amows",
-            "jhkp6615",
-            "69mrpftg",
-            "atm9pv3u",
-            "txcwtb29",
-            "b3qo3237",
-            "y7tpxmie",
-            "8en5sdxw",
-            "fen95107",
-            "3zdvqr1u",
-            "o67fogvg"
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "q7km4orc"
           ],
           "note": ""
         },
         {
-          "id": "orjeq91f",
+          "id": "40mx6mh6",
           "label": "Part 2",
           "start": 18,
           "formation": "4-4-2",
           "slots": [
-            "so3amows",
-            "jhkp6615",
-            "94y3mhtl",
-            "atm9pv3u",
-            "txcwtb29",
-            "53nyql1t",
-            "y7tpxmie",
-            "8en5sdxw",
-            "fen95107",
-            "3zdvqr1u",
-            "o67fogvg"
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
           ],
           "note": ""
         },
         {
-          "id": "dx4ghkz5",
+          "id": "lo5gmb1r",
           "label": "Part 3",
           "start": 35,
           "formation": "4-4-2",
           "slots": [
-            "o67fogvg",
-            "jhkp6615",
-            "69mrpftg",
-            "atm9pv3u",
-            "txcwtb29",
-            "xixuor3i",
-            "y7tpxmie",
-            "8va97bh4",
-            "fen95107",
-            "3zdvqr1u",
-            "so3amows"
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
           ],
           "note": ""
         },
         {
-          "id": "h1zk3izb",
+          "id": "fgfazprl",
           "label": "Part 4",
           "start": 53,
           "formation": "4-4-2",
           "slots": [
-            "8en5sdxw",
-            "txcwtb29",
-            "94y3mhtl",
-            "jhkp6615",
-            "atm9pv3u",
-            "53nyql1t",
-            "y7tpxmie",
-            "8va97bh4",
-            "fen95107",
-            "3zdvqr1u",
-            "so3amows"
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
           ],
           "note": ""
         }
@@ -422,149 +297,109 @@
       "notes": ""
     }
   ],
-  "activeId": "rqqv0zz1",
+  "activeId": "c3hh6h4h",
   "match": {
-    "phase": "ft",
+    "phase": "pre",
     "running": false,
-    "runStart": 1790417497996,
-    "accum": 2128.223,
-    "events": [
+    "runStart": 0,
+    "accum": 0,
+    "events": [],
+    "acked": []
+  },
+  "custom": {},
+  "board": {
+    "tokens": [
       {
-        "id": "lmhawgsy",
-        "t": 0,
-        "type": "phase",
-        "text": "Kick-off"
+        "id": "66g6g3nu",
+        "kind": "us",
+        "label": "MS",
+        "name": "Martha S",
+        "x": 34,
+        "y": 90
       },
       {
-        "id": "7j3lq2e3",
-        "t": 618,
-        "type": "goal",
-        "text": "Goal, Lyla"
+        "id": "1h3zcwcx",
+        "kind": "us",
+        "label": "PIP",
+        "name": "Pippa",
+        "x": 9.5,
+        "y": 70
       },
       {
-        "id": "pxvrvmcl",
-        "t": 820,
-        "type": "goal",
-        "text": "Goal, Isi"
+        "id": "b59sg49p",
+        "kind": "us",
+        "label": "ELL",
+        "name": "Ellen",
+        "x": 25.2,
+        "y": 75
       },
       {
-        "id": "zkriayj6",
-        "t": 1038,
-        "type": "goal",
-        "text": "Goal, Evie"
+        "id": "e3rsipkb",
+        "kind": "us",
+        "label": "EVA",
+        "name": "Eva",
+        "x": 42.8,
+        "y": 75
       },
       {
-        "id": "lfx4gnct",
-        "t": 1139,
-        "type": "sub",
-        "text": "Ellen on for Silvie (CB)"
+        "id": "k45wp0ur",
+        "kind": "us",
+        "label": "POL",
+        "name": "Polly",
+        "x": 58.5,
+        "y": 70
       },
       {
-        "id": "h9fwlzae",
-        "t": 1139,
-        "type": "sub",
-        "text": "Scarlett on for Isi H (RM)"
+        "id": "ougowt0z",
+        "kind": "us",
+        "label": "ISI",
+        "name": "Isi",
+        "x": 34,
+        "y": 60
       },
       {
-        "id": "yibmpsba",
-        "t": 2437,
-        "type": "phase",
-        "text": "Half-time"
+        "id": "g1jfybto",
+        "kind": "us",
+        "label": "EVI",
+        "name": "Evie",
+        "x": 9.5,
+        "y": 40
       },
       {
-        "id": "sup94pfu",
-        "t": 2100,
-        "type": "phase",
-        "text": "Second half kick-off"
+        "id": "zh2f9bhc",
+        "kind": "us",
+        "label": "VIC",
+        "name": "Victoria",
+        "x": 25.2,
+        "y": 44
       },
       {
-        "id": "ymsi1jak",
-        "t": 3760,
-        "type": "goal",
-        "text": "Goal, Leontine"
+        "id": "rqn3qkjo",
+        "kind": "us",
+        "label": "CHA",
+        "name": "Charlotte",
+        "x": 42.9,
+        "y": 43.5
       },
       {
-        "id": "2blophko",
-        "t": 4201,
-        "type": "goal",
-        "text": "Goal, Lyla"
+        "id": "ghv6dejv",
+        "kind": "us",
+        "label": "SCA",
+        "name": "Scarlett",
+        "x": 58.5,
+        "y": 40
       },
       {
-        "id": "ze7r8cni",
-        "t": 4228,
-        "type": "phase",
-        "text": "Full time"
+        "id": "nw8powom",
+        "kind": "us",
+        "label": "LYL",
+        "name": "Lyla",
+        "x": 34,
+        "y": 17
       }
     ],
-    "acked": [
-      "rtwrowel"
-    ]
-  },
-  "custom": {
-    "11": {
-      "Jez’s Starting": [
-        [
-          "GK",
-          50,
-          90
-        ],
-        [
-          "LB",
-          14,
-          70
-        ],
-        [
-          "CB",
-          37,
-          75
-        ],
-        [
-          "CB",
-          63,
-          75
-        ],
-        [
-          "RB",
-          86,
-          70
-        ],
-        [
-          "DM",
-          64,
-          57
-        ],
-        [
-          "LM",
-          12,
-          44
-        ],
-        [
-          "CM",
-          34,
-          57
-        ],
-        [
-          "CM",
-          50,
-          41
-        ],
-        [
-          "RM",
-          87,
-          44
-        ],
-        [
-          "ST",
-          50,
-          17
-        ]
-      ]
-    }
-  },
-  "board": {
-    "tokens": [],
     "lines": [],
-    "from": ""
+    "from": "Part 2, 4-1-4-1"
   },
   "boards": []
 }
