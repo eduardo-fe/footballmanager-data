@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "updatedAt": 1791026904933,
+  "updatedAt": 1791636793070,
   "roster": [
     {
       "id": "q7km4orc",
@@ -91,20 +91,22 @@
       "id": "pxs260a1",
       "name": "Sophie",
       "num": ""
+    },
+    {
+      "id": "w7pcty2x",
+      "name": "Myla",
+      "num": ""
     }
   ],
   "day": {
-    "opp": "Oldham cup",
-    "date": "2026-10-04",
+    "opp": "Flixton",
+    "date": "2026-10-10",
     "halfMins": 35,
     "size": 11,
     "avail": [
-      "q7km4orc",
-      "94y3mhtl",
       "3zdvqr1u",
       "xixuor3i",
       "2y9xae95",
-      "so3amows",
       "o67fogvg",
       "8en5sdxw",
       "69mrpftg",
@@ -114,9 +116,9 @@
       "atm9pv3u",
       "8va97bh4",
       "y7tpxmie",
-      "b3qo3237",
       "pxs260a1",
-      "fen95107"
+      "fen95107",
+      "q7km4orc"
     ]
   },
   "strategies": [
@@ -128,79 +130,19 @@
           "id": "edjbduiy",
           "label": "Part 1",
           "start": 0,
-          "formation": "4-1-4-1",
+          "formation": "Jezs CO",
           "slots": [
             "2y9xae95",
-            "jhkp6615",
-            "pxs260a1",
-            "atm9pv3u",
             "69mrpftg",
-            "8va97bh4",
-            "o67fogvg",
-            "3zdvqr1u",
-            "y7tpxmie",
-            "94y3mhtl",
-            "q7km4orc"
-          ],
-          "note": ""
-        },
-        {
-          "id": "rtwrowel",
-          "label": "Part 2",
-          "start": 18,
-          "formation": "4-1-4-1",
-          "slots": [
-            "2y9xae95",
+            "pxs260a1",
             "jhkp6615",
-            "94y3mhtl",
-            "atm9pv3u",
             "txcwtb29",
-            "y7tpxmie",
+            "8va97bh4",
             "53nyql1t",
             "3zdvqr1u",
-            "8en5sdxw",
+            "atm9pv3u",
             "fen95107",
             "q7km4orc"
-          ],
-          "note": ""
-        },
-        {
-          "id": "swnbuuag",
-          "label": "Part 3",
-          "start": 35,
-          "formation": "4-1-4-1",
-          "slots": [
-            "2y9xae95",
-            "jhkp6615",
-            "69mrpftg",
-            "atm9pv3u",
-            "txcwtb29",
-            "y7tpxmie",
-            "8va97bh4",
-            "3zdvqr1u",
-            "o67fogvg",
-            "fen95107",
-            "so3amows"
-          ],
-          "note": ""
-        },
-        {
-          "id": "wthgnb1v",
-          "label": "Part 4",
-          "start": 53,
-          "formation": "4-4-2",
-          "slots": [
-            "2y9xae95",
-            "jhkp6615",
-            "94y3mhtl",
-            "atm9pv3u",
-            "txcwtb29",
-            "xixuor3i",
-            "3zdvqr1u",
-            "o67fogvg",
-            "fen95107",
-            "q7km4orc",
-            "so3amows"
           ],
           "note": ""
         }
@@ -218,77 +160,17 @@
           "start": 0,
           "formation": "4-4-2",
           "slots": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
+            "53nyql1t",
+            "atm9pv3u",
+            "o67fogvg",
+            "69mrpftg",
+            "2y9xae95",
+            "fen95107",
+            "jhkp6615",
+            "txcwtb29",
+            "pxs260a1",
+            "94y3mhtl",
             "q7km4orc"
-          ],
-          "note": ""
-        },
-        {
-          "id": "40mx6mh6",
-          "label": "Part 2",
-          "start": 18,
-          "formation": "4-4-2",
-          "slots": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "note": ""
-        },
-        {
-          "id": "lo5gmb1r",
-          "label": "Part 3",
-          "start": 35,
-          "formation": "4-4-2",
-          "slots": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
-          ],
-          "note": ""
-        },
-        {
-          "id": "fgfazprl",
-          "label": "Part 4",
-          "start": 53,
-          "formation": "4-4-2",
-          "slots": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null
           ],
           "note": ""
         }
@@ -297,7 +179,7 @@
       "notes": ""
     }
   ],
-  "activeId": "c3hh6h4h",
+  "activeId": "rqqv0zz1",
   "match": {
     "phase": "pre",
     "running": false,
@@ -306,7 +188,67 @@
     "events": [],
     "acked": []
   },
-  "custom": {},
+  "custom": {
+    "11": {
+      "Jezs CO": [
+        [
+          "GK",
+          50,
+          90
+        ],
+        [
+          "LB",
+          14,
+          70
+        ],
+        [
+          "CB",
+          37,
+          75
+        ],
+        [
+          "CB",
+          63,
+          75
+        ],
+        [
+          "RB",
+          86,
+          70
+        ],
+        [
+          "DM",
+          35,
+          55
+        ],
+        [
+          "LM",
+          14,
+          40
+        ],
+        [
+          "CM",
+          51,
+          33
+        ],
+        [
+          "CM",
+          66,
+          55
+        ],
+        [
+          "RM",
+          86,
+          40
+        ],
+        [
+          "ST",
+          50,
+          17
+        ]
+      ]
+    }
+  },
   "board": {
     "tokens": [
       {
@@ -401,5 +343,209 @@
     "lines": [],
     "from": "Part 2, 4-1-4-1"
   },
-  "boards": []
+  "boards": [],
+  "history": [
+    {
+      "id": "l4u66zed",
+      "date": "2026-10-10",
+      "opp": "Flixton",
+      "size": 11,
+      "halfMins": 35,
+      "plan": "Plan A",
+      "avail": [
+        "3zdvqr1u",
+        "xixuor3i",
+        "2y9xae95",
+        "o67fogvg",
+        "8en5sdxw",
+        "69mrpftg",
+        "jhkp6615",
+        "txcwtb29",
+        "53nyql1t",
+        "atm9pv3u",
+        "8va97bh4",
+        "y7tpxmie",
+        "pxs260a1",
+        "fen95107",
+        "q7km4orc"
+      ],
+      "starters": [
+        "2y9xae95",
+        "69mrpftg",
+        "pxs260a1",
+        "jhkp6615",
+        "txcwtb29",
+        "8va97bh4",
+        "53nyql1t",
+        "3zdvqr1u",
+        "atm9pv3u",
+        "fen95107",
+        "q7km4orc"
+      ],
+      "secs": {
+        "q7km4orc": 505,
+        "fen95107": 3414,
+        "69mrpftg": 2801,
+        "53nyql1t": 2487,
+        "y7tpxmie": 1363,
+        "8va97bh4": 3688,
+        "2y9xae95": 4164,
+        "pxs260a1": 4164,
+        "jhkp6615": 4164,
+        "txcwtb29": 4164,
+        "3zdvqr1u": 4164,
+        "atm9pv3u": 4164,
+        "8en5sdxw": 3659,
+        "o67fogvg": 2427,
+        "xixuor3i": 476
+      },
+      "segs": [
+        {
+          "f": "Jezs CO",
+          "from": 0,
+          "to": 4200
+        }
+      ],
+      "end": 4200,
+      "us": 1,
+      "them": 5,
+      "goals": [
+        {
+          "t": 1006,
+          "ph": "h1",
+          "us": true,
+          "pid": "8en5sdxw"
+        },
+        {
+          "t": 1290,
+          "ph": "h1",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 2185,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 2537,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 3128,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 3923,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "type": "phase",
+          "text": "Kick-off"
+        },
+        {
+          "t": 505,
+          "type": "sub",
+          "text": "Charlotte on for Lyla (ST)"
+        },
+        {
+          "t": 1006,
+          "type": "goal",
+          "text": "Goal, Charlotte"
+        },
+        {
+          "t": 1290,
+          "type": "opp",
+          "text": "Goal for Flixton"
+        },
+        {
+          "t": 1737,
+          "type": "sub",
+          "text": "Leontine on for Scarlett (RM)"
+        },
+        {
+          "t": 1742,
+          "type": "sub",
+          "text": "Isi on for Silvie (LB)"
+        },
+        {
+          "t": 2100,
+          "type": "phase",
+          "text": "Second half kick-off"
+        },
+        {
+          "t": 2147,
+          "type": "phase",
+          "text": "Half-time"
+        },
+        {
+          "t": 2185,
+          "type": "opp",
+          "text": "Goal for Flixton"
+        },
+        {
+          "t": 2487,
+          "type": "sub",
+          "text": "Scarlett on for Evie (LM)"
+        },
+        {
+          "t": 2537,
+          "type": "opp",
+          "text": "Goal for Flixton"
+        },
+        {
+          "t": 3105,
+          "type": "sub",
+          "text": "Silvie on for Isi (LB)"
+        },
+        {
+          "t": 3128,
+          "type": "opp",
+          "text": "Goal for Flixton"
+        },
+        {
+          "t": 3688,
+          "type": "sub",
+          "text": "Martha C on for Rosie (DM)"
+        },
+        {
+          "t": 3923,
+          "type": "opp",
+          "text": "Goal for Flixton"
+        },
+        {
+          "t": 4164,
+          "type": "phase",
+          "text": "Full time"
+        }
+      ],
+      "names": {
+        "2y9xae95": "Martha S",
+        "69mrpftg": "Silvie",
+        "pxs260a1": "Sophie",
+        "jhkp6615": "Pippa",
+        "txcwtb29": "Polly",
+        "8va97bh4": "Rosie",
+        "53nyql1t": "Evie",
+        "3zdvqr1u": "Victoria",
+        "atm9pv3u": "Eva",
+        "fen95107": "Scarlett",
+        "q7km4orc": "Lyla",
+        "y7tpxmie": "Isi",
+        "8en5sdxw": "Charlotte",
+        "o67fogvg": "Leontine",
+        "xixuor3i": "Martha C"
+      }
+    }
+  ]
 }
