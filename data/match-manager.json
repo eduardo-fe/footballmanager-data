@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "updatedAt": 1791636793070,
+  "updatedAt": 1792234326972,
   "roster": [
     {
       "id": "q7km4orc",
@@ -99,14 +99,13 @@
     }
   ],
   "day": {
-    "opp": "Flixton",
-    "date": "2026-10-10",
+    "opp": "Rocs",
+    "date": "2026-10-17",
     "halfMins": 35,
     "size": 11,
     "avail": [
       "3zdvqr1u",
       "xixuor3i",
-      "2y9xae95",
       "o67fogvg",
       "8en5sdxw",
       "69mrpftg",
@@ -115,10 +114,12 @@
       "53nyql1t",
       "atm9pv3u",
       "8va97bh4",
-      "y7tpxmie",
       "pxs260a1",
       "fen95107",
-      "q7km4orc"
+      "q7km4orc",
+      "so3amows",
+      "94y3mhtl",
+      "w7pcty2x"
     ]
   },
   "strategies": [
@@ -132,16 +133,16 @@
           "start": 0,
           "formation": "Jezs CO",
           "slots": [
-            "2y9xae95",
-            "69mrpftg",
-            "pxs260a1",
+            "so3amows",
             "jhkp6615",
-            "txcwtb29",
-            "8va97bh4",
+            "pxs260a1",
+            "atm9pv3u",
+            "94y3mhtl",
+            "w7pcty2x",
             "53nyql1t",
             "3zdvqr1u",
-            "atm9pv3u",
-            "fen95107",
+            "8en5sdxw",
+            "o67fogvg",
             "q7km4orc"
           ],
           "note": ""
@@ -181,12 +182,387 @@
   ],
   "activeId": "rqqv0zz1",
   "match": {
-    "phase": "pre",
+    "phase": "ft",
     "running": false,
-    "runStart": 0,
-    "accum": 0,
-    "events": [],
-    "acked": []
+    "runStart": 1792232156385,
+    "accum": 2170.587,
+    "events": [
+      {
+        "id": "q1jn1mn4",
+        "t": 0,
+        "type": "phase",
+        "text": "Kick-off",
+        "ph": "h1"
+      },
+      {
+        "id": "uly26kcw",
+        "t": 58,
+        "type": "goal",
+        "text": "Goal, Lyla",
+        "ph": "h1",
+        "pid": "q7km4orc"
+      },
+      {
+        "id": "9hpud0tg",
+        "t": 462,
+        "type": "goal",
+        "text": "Goal, Lyla",
+        "ph": "h1",
+        "pid": "q7km4orc"
+      },
+      {
+        "id": "lszzaiun",
+        "t": 1244,
+        "type": "sub",
+        "text": "Polly on for Ellen (RB)",
+        "ph": "h1",
+        "slot": 4,
+        "on": "txcwtb29",
+        "off": "94y3mhtl"
+      },
+      {
+        "id": "s5xwr42n",
+        "t": 1281,
+        "type": "goal",
+        "text": "Goal, Lyla",
+        "ph": "h1",
+        "pid": "q7km4orc"
+      },
+      {
+        "id": "fjwv1gnl",
+        "t": 1344,
+        "type": "sub",
+        "text": "Scarlett on for Leontine (RM)",
+        "ph": "h1",
+        "slot": 9,
+        "on": "fen95107",
+        "off": "o67fogvg"
+      },
+      {
+        "id": "xr2ma49s",
+        "t": 1589,
+        "type": "swap",
+        "text": "Sophie to GK, Alice to CB",
+        "ph": "h1",
+        "a": 2,
+        "b": 0
+      },
+      {
+        "id": "ibp2zgm1",
+        "t": 1600,
+        "type": "sub",
+        "text": "Ellen on for Pippa (LB)",
+        "ph": "h1",
+        "slot": 1,
+        "on": "94y3mhtl",
+        "off": "jhkp6615"
+      },
+      {
+        "id": "ooje4e4i",
+        "t": 1606,
+        "type": "sub",
+        "text": "Silvie on for Polly (RB)",
+        "ph": "h1",
+        "slot": 4,
+        "on": "69mrpftg",
+        "off": "txcwtb29"
+      },
+      {
+        "id": "vcdvt3kg",
+        "t": 1624,
+        "type": "sub",
+        "text": "Martha C on for Scarlett (RM)",
+        "ph": "h1",
+        "slot": 9,
+        "on": "xixuor3i",
+        "off": "fen95107"
+      },
+      {
+        "id": "lainqdd4",
+        "t": 1628,
+        "type": "sub",
+        "text": "Rosie on for Evie (LM)",
+        "ph": "h1",
+        "slot": 6,
+        "on": "8va97bh4",
+        "off": "53nyql1t"
+      },
+      {
+        "id": "pboe8gpw",
+        "t": 1632,
+        "type": "sub",
+        "text": "Leontine on for Charlotte (CM)",
+        "ph": "h1",
+        "slot": 8,
+        "on": "o67fogvg",
+        "off": "8en5sdxw"
+      },
+      {
+        "id": "rz1s1lee",
+        "t": 1733,
+        "type": "lineup",
+        "text": "Shape changed to 4-4-2",
+        "ph": "h1",
+        "formation": "4-4-2",
+        "slots": [
+          "pxs260a1",
+          "94y3mhtl",
+          "so3amows",
+          "atm9pv3u",
+          "69mrpftg",
+          "8va97bh4",
+          "w7pcty2x",
+          "o67fogvg",
+          "xixuor3i",
+          "q7km4orc",
+          "3zdvqr1u"
+        ]
+      },
+      {
+        "id": "05h6m63e",
+        "t": 1749,
+        "type": "swap",
+        "text": "Myla to CB, Alice to CM",
+        "ph": "h1",
+        "a": 6,
+        "b": 2
+      },
+      {
+        "id": "6acmol0k",
+        "t": 1755,
+        "type": "swap",
+        "text": "Victoria to CM, Alice to ST",
+        "ph": "h1",
+        "a": 10,
+        "b": 6
+      },
+      {
+        "id": "5jgd6rq2",
+        "t": 1807,
+        "type": "goal",
+        "text": "Goal, Victoria",
+        "ph": "h1",
+        "pid": "3zdvqr1u"
+      },
+      {
+        "id": "teaoc302",
+        "t": 2109,
+        "type": "goal",
+        "text": "Goal, Lyla",
+        "ph": "h1",
+        "pid": "q7km4orc"
+      },
+      {
+        "id": "cpv1pwlj",
+        "t": 2203,
+        "type": "phase",
+        "text": "Half-time",
+        "ph": "h1"
+      },
+      {
+        "id": "hx4gsfjn",
+        "t": 2100,
+        "type": "phase",
+        "text": "Second half kick-off",
+        "ph": "h2"
+      },
+      {
+        "id": "way581cl",
+        "t": 2200,
+        "type": "goal",
+        "text": "Goal, Victoria",
+        "ph": "h2",
+        "pid": "3zdvqr1u"
+      },
+      {
+        "id": "de8lisgb",
+        "t": 2680,
+        "type": "goal",
+        "text": "Goal, Lyla",
+        "ph": "h2",
+        "pid": "q7km4orc"
+      },
+      {
+        "id": "56ivbqx1",
+        "t": 3036,
+        "type": "sub",
+        "text": "Scarlett on for Martha C (RM)",
+        "ph": "h2",
+        "slot": 8,
+        "on": "fen95107",
+        "off": "xixuor3i"
+      },
+      {
+        "id": "vdqc3j46",
+        "t": 3053,
+        "type": "sub",
+        "text": "Charlotte on for Leontine (CM)",
+        "ph": "h2",
+        "slot": 7,
+        "on": "8en5sdxw",
+        "off": "o67fogvg"
+      },
+      {
+        "id": "351f2xda",
+        "t": 3065,
+        "type": "sub",
+        "text": "Pippa on for Silvie (RB)",
+        "ph": "h2",
+        "slot": 4,
+        "on": "jhkp6615",
+        "off": "69mrpftg"
+      },
+      {
+        "id": "j54527lj",
+        "t": 3083,
+        "type": "lineup",
+        "text": "Shape changed to Jezs CO",
+        "ph": "h2",
+        "formation": "Jezs CO",
+        "slots": [
+          "pxs260a1",
+          "94y3mhtl",
+          "w7pcty2x",
+          "atm9pv3u",
+          "jhkp6615",
+          "3zdvqr1u",
+          "8va97bh4",
+          "so3amows",
+          "8en5sdxw",
+          "fen95107",
+          "q7km4orc"
+        ]
+      },
+      {
+        "id": "7r75zmeo",
+        "t": 3090,
+        "type": "swap",
+        "text": "Alice to ST, Lyla to CM",
+        "ph": "h2",
+        "a": 7,
+        "b": 10
+      },
+      {
+        "id": "hfblq6rx",
+        "t": 3147,
+        "type": "swap",
+        "text": "Ellen to GK, Sophie to LB",
+        "ph": "h2",
+        "a": 1,
+        "b": 0
+      },
+      {
+        "id": "nuftgk4n",
+        "t": 3167,
+        "type": "sub",
+        "text": "Evie on for Rosie (LM)",
+        "ph": "h2",
+        "slot": 6,
+        "on": "53nyql1t",
+        "off": "8va97bh4"
+      },
+      {
+        "id": "y4z6o8k9",
+        "t": 3185,
+        "type": "swap",
+        "text": "Pippa to LB, Sophie to RB",
+        "ph": "h2",
+        "a": 4,
+        "b": 1
+      },
+      {
+        "id": "1h3ddp7q",
+        "t": 3230,
+        "type": "sub",
+        "text": "Polly on for Lyla (CM)",
+        "ph": "h2",
+        "slot": 7,
+        "on": "txcwtb29",
+        "off": "q7km4orc"
+      },
+      {
+        "id": "sg5o3mw3",
+        "t": 3237,
+        "type": "swap",
+        "text": "Polly to CB, Myla to CM",
+        "ph": "h2",
+        "a": 7,
+        "b": 2
+      },
+      {
+        "id": "lr4qcqe3",
+        "t": 3463,
+        "type": "opp",
+        "text": "Goal for Rocs",
+        "ph": "h2"
+      },
+      {
+        "id": "i5igocp5",
+        "t": 3531,
+        "type": "goal",
+        "text": "Goal, Alice",
+        "ph": "h2",
+        "pid": "so3amows"
+      },
+      {
+        "id": "qz013n82",
+        "t": 4087,
+        "type": "goal",
+        "text": "Goal, Myla",
+        "ph": "h2",
+        "pid": "w7pcty2x"
+      },
+      {
+        "id": "n588hq6u",
+        "t": 4270,
+        "type": "phase",
+        "text": "Full time",
+        "ph": "h2"
+      }
+    ],
+    "acked": [],
+    "start": {
+      "formation": "Jezs CO",
+      "slots": [
+        "so3amows",
+        "jhkp6615",
+        "pxs260a1",
+        "atm9pv3u",
+        "94y3mhtl",
+        "w7pcty2x",
+        "53nyql1t",
+        "3zdvqr1u",
+        "8en5sdxw",
+        "o67fogvg",
+        "q7km4orc"
+      ]
+    },
+    "archivedId": "ozdap7lb",
+    "meta": {
+      "date": "2026-10-17",
+      "opp": "Rocs",
+      "size": 11,
+      "halfMins": 35,
+      "plan": "Plan A",
+      "avail": [
+        "3zdvqr1u",
+        "xixuor3i",
+        "o67fogvg",
+        "8en5sdxw",
+        "69mrpftg",
+        "jhkp6615",
+        "txcwtb29",
+        "53nyql1t",
+        "atm9pv3u",
+        "8va97bh4",
+        "pxs260a1",
+        "fen95107",
+        "q7km4orc",
+        "so3amows",
+        "94y3mhtl",
+        "w7pcty2x"
+      ]
+    }
   },
   "custom": {
     "11": {
@@ -345,6 +721,340 @@
   },
   "boards": [],
   "history": [
+    {
+      "id": "ozdap7lb",
+      "date": "2026-10-17",
+      "opp": "Rocs",
+      "size": 11,
+      "halfMins": 35,
+      "plan": "Plan A",
+      "avail": [
+        "3zdvqr1u",
+        "xixuor3i",
+        "o67fogvg",
+        "8en5sdxw",
+        "69mrpftg",
+        "jhkp6615",
+        "txcwtb29",
+        "53nyql1t",
+        "atm9pv3u",
+        "8va97bh4",
+        "pxs260a1",
+        "fen95107",
+        "q7km4orc",
+        "so3amows",
+        "94y3mhtl",
+        "w7pcty2x"
+      ],
+      "starters": [
+        "so3amows",
+        "jhkp6615",
+        "pxs260a1",
+        "atm9pv3u",
+        "94y3mhtl",
+        "w7pcty2x",
+        "53nyql1t",
+        "3zdvqr1u",
+        "8en5sdxw",
+        "o67fogvg",
+        "q7km4orc"
+      ],
+      "secs": {
+        "94y3mhtl": 3915,
+        "o67fogvg": 2765,
+        "jhkp6615": 2806,
+        "txcwtb29": 1403,
+        "fen95107": 1515,
+        "53nyql1t": 2732,
+        "8en5sdxw": 2850,
+        "xixuor3i": 1412,
+        "69mrpftg": 1459,
+        "8va97bh4": 1539,
+        "q7km4orc": 3230,
+        "so3amows": 4271,
+        "pxs260a1": 4271,
+        "atm9pv3u": 4271,
+        "w7pcty2x": 4271,
+        "3zdvqr1u": 4271
+      },
+      "segs": [
+        {
+          "f": "Jezs CO",
+          "from": 0,
+          "to": 1733
+        },
+        {
+          "f": "4-4-2",
+          "from": 1733,
+          "to": 3083
+        },
+        {
+          "f": "Jezs CO",
+          "from": 3083,
+          "to": 4270
+        }
+      ],
+      "end": 4270,
+      "us": 9,
+      "them": 1,
+      "goals": [
+        {
+          "t": 58,
+          "ph": "h1",
+          "us": true,
+          "pid": "q7km4orc"
+        },
+        {
+          "t": 462,
+          "ph": "h1",
+          "us": true,
+          "pid": "q7km4orc"
+        },
+        {
+          "t": 1281,
+          "ph": "h1",
+          "us": true,
+          "pid": "q7km4orc"
+        },
+        {
+          "t": 1807,
+          "ph": "h1",
+          "us": true,
+          "pid": "3zdvqr1u"
+        },
+        {
+          "t": 2109,
+          "ph": "h1",
+          "us": true,
+          "pid": "q7km4orc"
+        },
+        {
+          "t": 2200,
+          "ph": "h2",
+          "us": true,
+          "pid": "3zdvqr1u"
+        },
+        {
+          "t": 2680,
+          "ph": "h2",
+          "us": true,
+          "pid": "q7km4orc"
+        },
+        {
+          "t": 3463,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 3531,
+          "ph": "h2",
+          "us": true,
+          "pid": "so3amows"
+        },
+        {
+          "t": 4087,
+          "ph": "h2",
+          "us": true,
+          "pid": "w7pcty2x"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "type": "phase",
+          "text": "Kick-off"
+        },
+        {
+          "t": 58,
+          "type": "goal",
+          "text": "Goal, Lyla"
+        },
+        {
+          "t": 462,
+          "type": "goal",
+          "text": "Goal, Lyla"
+        },
+        {
+          "t": 1244,
+          "type": "sub",
+          "text": "Polly on for Ellen (RB)"
+        },
+        {
+          "t": 1281,
+          "type": "goal",
+          "text": "Goal, Lyla"
+        },
+        {
+          "t": 1344,
+          "type": "sub",
+          "text": "Scarlett on for Leontine (RM)"
+        },
+        {
+          "t": 1589,
+          "type": "swap",
+          "text": "Sophie to GK, Alice to CB"
+        },
+        {
+          "t": 1600,
+          "type": "sub",
+          "text": "Ellen on for Pippa (LB)"
+        },
+        {
+          "t": 1606,
+          "type": "sub",
+          "text": "Silvie on for Polly (RB)"
+        },
+        {
+          "t": 1624,
+          "type": "sub",
+          "text": "Martha C on for Scarlett (RM)"
+        },
+        {
+          "t": 1628,
+          "type": "sub",
+          "text": "Rosie on for Evie (LM)"
+        },
+        {
+          "t": 1632,
+          "type": "sub",
+          "text": "Leontine on for Charlotte (CM)"
+        },
+        {
+          "t": 1733,
+          "type": "lineup",
+          "text": "Shape changed to 4-4-2"
+        },
+        {
+          "t": 1749,
+          "type": "swap",
+          "text": "Myla to CB, Alice to CM"
+        },
+        {
+          "t": 1755,
+          "type": "swap",
+          "text": "Victoria to CM, Alice to ST"
+        },
+        {
+          "t": 1807,
+          "type": "goal",
+          "text": "Goal, Victoria"
+        },
+        {
+          "t": 2100,
+          "type": "phase",
+          "text": "Second half kick-off"
+        },
+        {
+          "t": 2109,
+          "type": "goal",
+          "text": "Goal, Lyla"
+        },
+        {
+          "t": 2200,
+          "type": "goal",
+          "text": "Goal, Victoria"
+        },
+        {
+          "t": 2203,
+          "type": "phase",
+          "text": "Half-time"
+        },
+        {
+          "t": 2680,
+          "type": "goal",
+          "text": "Goal, Lyla"
+        },
+        {
+          "t": 3036,
+          "type": "sub",
+          "text": "Scarlett on for Martha C (RM)"
+        },
+        {
+          "t": 3053,
+          "type": "sub",
+          "text": "Charlotte on for Leontine (CM)"
+        },
+        {
+          "t": 3065,
+          "type": "sub",
+          "text": "Pippa on for Silvie (RB)"
+        },
+        {
+          "t": 3083,
+          "type": "lineup",
+          "text": "Shape changed to Jezs CO"
+        },
+        {
+          "t": 3090,
+          "type": "swap",
+          "text": "Alice to ST, Lyla to CM"
+        },
+        {
+          "t": 3147,
+          "type": "swap",
+          "text": "Ellen to GK, Sophie to LB"
+        },
+        {
+          "t": 3167,
+          "type": "sub",
+          "text": "Evie on for Rosie (LM)"
+        },
+        {
+          "t": 3185,
+          "type": "swap",
+          "text": "Pippa to LB, Sophie to RB"
+        },
+        {
+          "t": 3230,
+          "type": "sub",
+          "text": "Polly on for Lyla (CM)"
+        },
+        {
+          "t": 3237,
+          "type": "swap",
+          "text": "Polly to CB, Myla to CM"
+        },
+        {
+          "t": 3463,
+          "type": "opp",
+          "text": "Goal for Rocs"
+        },
+        {
+          "t": 3531,
+          "type": "goal",
+          "text": "Goal, Alice"
+        },
+        {
+          "t": 4087,
+          "type": "goal",
+          "text": "Goal, Myla"
+        },
+        {
+          "t": 4270,
+          "type": "phase",
+          "text": "Full time"
+        }
+      ],
+      "names": {
+        "so3amows": "Alice",
+        "jhkp6615": "Pippa",
+        "pxs260a1": "Sophie",
+        "atm9pv3u": "Eva",
+        "94y3mhtl": "Ellen",
+        "w7pcty2x": "Myla",
+        "53nyql1t": "Evie",
+        "3zdvqr1u": "Victoria",
+        "8en5sdxw": "Charlotte",
+        "o67fogvg": "Leontine",
+        "q7km4orc": "Lyla",
+        "txcwtb29": "Polly",
+        "fen95107": "Scarlett",
+        "xixuor3i": "Martha C",
+        "69mrpftg": "Silvie",
+        "8va97bh4": "Rosie"
+      }
+    },
     {
       "id": "l4u66zed",
       "date": "2026-10-10",
