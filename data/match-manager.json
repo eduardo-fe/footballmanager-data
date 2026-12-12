@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "updatedAt": 1797011684635,
+  "updatedAt": 1797075960265,
   "roster": [
     {
       "id": "q7km4orc",
@@ -119,7 +119,8 @@
       "8va97bh4",
       "b3qo3237",
       "xixuor3i",
-      "so3amows"
+      "so3amows",
+      "69mrpftg"
     ]
   },
   "strategies": [
@@ -137,8 +138,8 @@
             "jhkp6615",
             "pxs260a1",
             "atm9pv3u",
-            "94y3mhtl",
-            "w7pcty2x",
+            "txcwtb29",
+            "y7tpxmie",
             "53nyql1t",
             "3zdvqr1u",
             "8en5sdxw",
@@ -184,134 +185,275 @@
   "match": {
     "phase": "ft",
     "running": false,
-    "runStart": 1795862667770,
-    "accum": 2638.666,
+    "runStart": 1797073965129,
+    "accum": 1995.135,
     "events": [
       {
-        "id": "mqefv3i9",
+        "id": "9dqf17qi",
         "t": 0,
         "type": "phase",
         "text": "Kick-off",
         "ph": "h1"
       },
       {
-        "id": "6i624bmn",
-        "t": 324,
-        "type": "sub",
-        "text": "Polly on for Ellen (RB)",
-        "ph": "h1",
-        "slot": 4,
-        "on": "txcwtb29",
-        "off": "94y3mhtl"
+        "id": "5gircq0u",
+        "t": 1062,
+        "type": "opp",
+        "text": "Goal for Stockpot County ",
+        "ph": "h1"
       },
       {
-        "id": "x0yhbn5c",
-        "t": 329,
-        "type": "sub",
-        "text": "Isi on for Charlotte (CM)",
+        "id": "orjvduh7",
+        "t": 1204,
+        "type": "goal",
+        "text": "Goal, Lyla",
         "ph": "h1",
-        "slot": 8,
-        "on": "y7tpxmie",
-        "off": "8en5sdxw"
+        "pid": "q7km4orc"
       },
       {
-        "id": "wcjd029z",
-        "t": 334,
+        "id": "xtx1itrw",
+        "t": 1424,
+        "type": "opp",
+        "text": "Goal for Stockpot County ",
+        "ph": "h1"
+      },
+      {
+        "id": "350p5kdb",
+        "t": 1484,
+        "type": "opp",
+        "text": "Goal for Stockpot County ",
+        "ph": "h1"
+      },
+      {
+        "id": "lafiqea3",
+        "t": 1500,
         "type": "sub",
-        "text": "Evie on for Martha S (LM)",
+        "text": "Leontine on for Evie (LM)",
         "ph": "h1",
         "slot": 6,
-        "on": "53nyql1t",
-        "off": "2y9xae95"
+        "on": "o67fogvg",
+        "off": "53nyql1t"
       },
       {
-        "id": "001hovpz",
-        "t": 343,
+        "id": "f39no7ge",
+        "t": 1561,
         "type": "sub",
-        "text": "Ellen on for Leontine (RM)",
+        "text": "Silvie on for Polly (RB)",
         "ph": "h1",
-        "slot": 9,
-        "on": "94y3mhtl",
-        "off": "o67fogvg"
+        "slot": 4,
+        "on": "69mrpftg",
+        "off": "txcwtb29"
       },
       {
-        "id": "apub6bs3",
-        "t": 1353,
-        "type": "goal",
-        "text": "Goal, Lyla",
-        "ph": "h1",
-        "pid": "q7km4orc"
+        "id": "fmtmemov",
+        "t": 1827,
+        "type": "opp",
+        "text": "Goal for Stockpot County ",
+        "ph": "h1"
       },
       {
-        "id": "iyuab8wj",
-        "t": 1431,
-        "type": "goal",
-        "text": "Goal, Lyla",
-        "ph": "h1",
-        "pid": "q7km4orc"
-      },
-      {
-        "id": "cbk1bamg",
-        "t": 2390,
+        "id": "bkwkhuf1",
+        "t": 2166,
         "type": "phase",
         "text": "Half-time",
         "ph": "h1"
       },
       {
-        "id": "7iiuy1qu",
+        "id": "ghl2z05r",
+        "t": 2100,
+        "type": "sub",
+        "text": "Rosie on for Charlotte (CM)",
+        "ph": "ht",
+        "slot": 8,
+        "on": "8va97bh4",
+        "off": "8en5sdxw"
+      },
+      {
+        "id": "lwu98a40",
+        "t": 2100,
+        "type": "sub",
+        "text": "Alice on for Scarlett (RM)",
+        "ph": "ht",
+        "slot": 9,
+        "on": "so3amows",
+        "off": "fen95107"
+      },
+      {
+        "id": "ns8dhskv",
+        "t": 2100,
+        "type": "sub",
+        "text": "Polly on for Silvie (RB)",
+        "ph": "ht",
+        "slot": 4,
+        "on": "txcwtb29",
+        "off": "69mrpftg"
+      },
+      {
+        "id": "tjbd2dst",
+        "t": 2100,
+        "type": "sub",
+        "text": "Isi H on for Polly (RB)",
+        "ph": "ht",
+        "slot": 4,
+        "on": "b3qo3237",
+        "off": "txcwtb29"
+      },
+      {
+        "id": "qyknu4he",
         "t": 2100,
         "type": "phase",
         "text": "Second half kick-off",
         "ph": "h2"
       },
       {
-        "id": "3pyu03q7",
-        "t": 2131,
+        "id": "hhfb7eav",
+        "t": 2276,
         "type": "opp",
-        "text": "Goal for Rochdale",
+        "text": "Goal for Stockpot County ",
         "ph": "h2"
       },
       {
-        "id": "kqrzpqxg",
-        "t": 2132,
+        "id": "38a0in7g",
+        "t": 2354,
         "type": "opp",
-        "text": "Goal for Rochdale",
+        "text": "Goal for Stockpot County ",
         "ph": "h2"
       },
       {
-        "id": "uwvvcnr8",
-        "t": 2135,
-        "type": "opp",
-        "text": "Goal for Rochdale",
-        "ph": "h2"
-      },
-      {
-        "id": "uviy4ff8",
-        "t": 2309,
-        "type": "goal",
-        "text": "Goal, Eva",
-        "ph": "h2",
-        "pid": "atm9pv3u"
-      },
-      {
-        "id": "4q6s0sb3",
-        "t": 3249,
+        "id": "icp5n9k7",
+        "t": 2426,
         "type": "goal",
         "text": "Goal, Lyla",
         "ph": "h2",
         "pid": "q7km4orc"
       },
       {
-        "id": "n55qiye8",
-        "t": 4000,
-        "type": "goal",
-        "text": "Goal, Isi",
+        "id": "nuwdgpx2",
+        "t": 2878,
+        "type": "sub",
+        "text": "Scarlett on for Leontine (LM)",
         "ph": "h2",
-        "pid": "y7tpxmie"
+        "slot": 6,
+        "on": "fen95107",
+        "off": "o67fogvg"
       },
       {
-        "id": "8itd88k7",
-        "t": 4738,
+        "id": "knmncf0l",
+        "t": 2888,
+        "type": "sub",
+        "text": "Charlotte on for Rosie (CM)",
+        "ph": "h2",
+        "slot": 8,
+        "on": "8en5sdxw",
+        "off": "8va97bh4"
+      },
+      {
+        "id": "3jql4kxa",
+        "t": 3011,
+        "type": "opp",
+        "text": "Goal for Stockpot County ",
+        "ph": "h2"
+      },
+      {
+        "id": "u7v6jknu",
+        "t": 3081,
+        "type": "sub",
+        "text": "Rosie on for Alice (RM)",
+        "ph": "h2",
+        "slot": 9,
+        "on": "8va97bh4",
+        "off": "so3amows"
+      },
+      {
+        "id": "smsr08c0",
+        "t": 3099,
+        "type": "sub",
+        "text": "Evie on for Charlotte (CM)",
+        "ph": "h2",
+        "slot": 8,
+        "on": "53nyql1t",
+        "off": "8en5sdxw"
+      },
+      {
+        "id": "4ji9p5fc",
+        "t": 3112,
+        "type": "swap",
+        "text": "Evie to RM, Rosie to CM",
+        "ph": "h2",
+        "a": 8,
+        "b": 9
+      },
+      {
+        "id": "2104wmw2",
+        "t": 3231,
+        "type": "opp",
+        "text": "Goal for Stockpot County ",
+        "ph": "h2"
+      },
+      {
+        "id": "uayrxcib",
+        "t": 3269,
+        "type": "swap",
+        "text": "Isi to GK, Martha S to DM",
+        "ph": "h2",
+        "a": 5,
+        "b": 0
+      },
+      {
+        "id": "m7w4agex",
+        "t": 3281,
+        "type": "swap",
+        "text": "Martha S to GK, Isi to DM",
+        "ph": "h2",
+        "a": 5,
+        "b": 0
+      },
+      {
+        "id": "vk42mwlc",
+        "t": 3289,
+        "type": "sub",
+        "text": "Martha C on for Isi (DM)",
+        "ph": "h2",
+        "slot": 5,
+        "on": "xixuor3i",
+        "off": "y7tpxmie"
+      },
+      {
+        "id": "pqmds10x",
+        "t": 3332,
+        "type": "swap",
+        "text": "Isi H to LB, Pippa to RB",
+        "ph": "h2",
+        "a": 4,
+        "b": 1
+      },
+      {
+        "id": "3724lu96",
+        "t": 3339,
+        "type": "sub",
+        "text": "Silvie on for Isi H (LB)",
+        "ph": "h2",
+        "slot": 1,
+        "on": "69mrpftg",
+        "off": "b3qo3237"
+      },
+      {
+        "id": "wojxeakt",
+        "t": 3630,
+        "type": "opp",
+        "text": "Goal for Stockpot County ",
+        "ph": "h2"
+      },
+      {
+        "id": "yfb3wbr3",
+        "t": 3931,
+        "type": "opp",
+        "text": "Goal for Stockpot County ",
+        "ph": "h2"
+      },
+      {
+        "id": "2gytin16",
+        "t": 4095,
         "type": "phase",
         "text": "Full time",
         "ph": "h2"
@@ -321,43 +463,44 @@
     "start": {
       "formation": "Jezs CO",
       "slots": [
-        "so3amows",
+        "2y9xae95",
         "jhkp6615",
         "pxs260a1",
         "atm9pv3u",
-        "94y3mhtl",
-        "w7pcty2x",
-        "2y9xae95",
+        "txcwtb29",
+        "y7tpxmie",
+        "53nyql1t",
         "3zdvqr1u",
         "8en5sdxw",
-        "o67fogvg",
+        "fen95107",
         "q7km4orc"
       ]
     },
-    "archivedId": "85itkb4x",
+    "archivedId": "dj27h686",
     "meta": {
-      "date": "2026-11-28",
-      "opp": "Rochdale",
+      "date": "2026-12-12",
+      "opp": "Stockpot County ",
       "size": 11,
       "halfMins": 35,
       "plan": "Plan A",
       "avail": [
         "3zdvqr1u",
-        "xixuor3i",
-        "o67fogvg",
         "8en5sdxw",
-        "69mrpftg",
         "jhkp6615",
         "txcwtb29",
         "53nyql1t",
         "atm9pv3u",
         "pxs260a1",
         "q7km4orc",
-        "so3amows",
-        "94y3mhtl",
-        "w7pcty2x",
         "y7tpxmie",
-        "2y9xae95"
+        "2y9xae95",
+        "fen95107",
+        "o67fogvg",
+        "8va97bh4",
+        "b3qo3237",
+        "xixuor3i",
+        "so3amows",
+        "69mrpftg"
       ]
     }
   },
@@ -518,6 +661,330 @@
   },
   "boards": [],
   "history": [
+    {
+      "id": "dj27h686",
+      "date": "2026-12-12",
+      "opp": "Stockpot County ",
+      "size": 11,
+      "halfMins": 35,
+      "plan": "Plan A",
+      "avail": [
+        "3zdvqr1u",
+        "8en5sdxw",
+        "jhkp6615",
+        "txcwtb29",
+        "53nyql1t",
+        "atm9pv3u",
+        "pxs260a1",
+        "q7km4orc",
+        "y7tpxmie",
+        "2y9xae95",
+        "fen95107",
+        "o67fogvg",
+        "8va97bh4",
+        "b3qo3237",
+        "xixuor3i",
+        "so3amows",
+        "69mrpftg"
+      ],
+      "starters": [
+        "2y9xae95",
+        "jhkp6615",
+        "pxs260a1",
+        "atm9pv3u",
+        "txcwtb29",
+        "y7tpxmie",
+        "53nyql1t",
+        "3zdvqr1u",
+        "8en5sdxw",
+        "fen95107",
+        "q7km4orc"
+      ],
+      "secs": {
+        "53nyql1t": 2496,
+        "txcwtb29": 1561,
+        "8en5sdxw": 2311,
+        "fen95107": 3317,
+        "69mrpftg": 1295,
+        "o67fogvg": 1378,
+        "8va97bh4": 1802,
+        "so3amows": 981,
+        "y7tpxmie": 3289,
+        "b3qo3237": 1239,
+        "2y9xae95": 4095,
+        "jhkp6615": 4095,
+        "pxs260a1": 4095,
+        "atm9pv3u": 4095,
+        "3zdvqr1u": 4095,
+        "q7km4orc": 4095,
+        "xixuor3i": 806
+      },
+      "segs": [
+        {
+          "f": "Jezs CO",
+          "from": 0,
+          "to": 4200
+        }
+      ],
+      "end": 4200,
+      "us": 2,
+      "them": 10,
+      "goals": [
+        {
+          "t": 1062,
+          "ph": "h1",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 1204,
+          "ph": "h1",
+          "us": true,
+          "pid": "q7km4orc"
+        },
+        {
+          "t": 1424,
+          "ph": "h1",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 1484,
+          "ph": "h1",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 1827,
+          "ph": "h1",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 2276,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 2354,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 2426,
+          "ph": "h2",
+          "us": true,
+          "pid": "q7km4orc"
+        },
+        {
+          "t": 3011,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 3231,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 3630,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        },
+        {
+          "t": 3931,
+          "ph": "h2",
+          "us": false,
+          "pid": null
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "type": "phase",
+          "text": "Kick-off"
+        },
+        {
+          "t": 1062,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 1204,
+          "type": "goal",
+          "text": "Goal, Lyla"
+        },
+        {
+          "t": 1424,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 1484,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 1500,
+          "type": "sub",
+          "text": "Leontine on for Evie (LM)"
+        },
+        {
+          "t": 1561,
+          "type": "sub",
+          "text": "Silvie on for Polly (RB)"
+        },
+        {
+          "t": 1827,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 2100,
+          "type": "sub",
+          "text": "Rosie on for Charlotte (CM)"
+        },
+        {
+          "t": 2100,
+          "type": "sub",
+          "text": "Alice on for Scarlett (RM)"
+        },
+        {
+          "t": 2100,
+          "type": "sub",
+          "text": "Polly on for Silvie (RB)"
+        },
+        {
+          "t": 2100,
+          "type": "sub",
+          "text": "Isi H on for Polly (RB)"
+        },
+        {
+          "t": 2100,
+          "type": "phase",
+          "text": "Second half kick-off"
+        },
+        {
+          "t": 2166,
+          "type": "phase",
+          "text": "Half-time"
+        },
+        {
+          "t": 2276,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 2354,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 2426,
+          "type": "goal",
+          "text": "Goal, Lyla"
+        },
+        {
+          "t": 2878,
+          "type": "sub",
+          "text": "Scarlett on for Leontine (LM)"
+        },
+        {
+          "t": 2888,
+          "type": "sub",
+          "text": "Charlotte on for Rosie (CM)"
+        },
+        {
+          "t": 3011,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 3081,
+          "type": "sub",
+          "text": "Rosie on for Alice (RM)"
+        },
+        {
+          "t": 3099,
+          "type": "sub",
+          "text": "Evie on for Charlotte (CM)"
+        },
+        {
+          "t": 3112,
+          "type": "swap",
+          "text": "Evie to RM, Rosie to CM"
+        },
+        {
+          "t": 3231,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 3269,
+          "type": "swap",
+          "text": "Isi to GK, Martha S to DM"
+        },
+        {
+          "t": 3281,
+          "type": "swap",
+          "text": "Martha S to GK, Isi to DM"
+        },
+        {
+          "t": 3289,
+          "type": "sub",
+          "text": "Martha C on for Isi (DM)"
+        },
+        {
+          "t": 3332,
+          "type": "swap",
+          "text": "Isi H to LB, Pippa to RB"
+        },
+        {
+          "t": 3339,
+          "type": "sub",
+          "text": "Silvie on for Isi H (LB)"
+        },
+        {
+          "t": 3630,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 3931,
+          "type": "opp",
+          "text": "Goal for Stockpot County "
+        },
+        {
+          "t": 4095,
+          "type": "phase",
+          "text": "Full time"
+        }
+      ],
+      "names": {
+        "2y9xae95": "Martha S",
+        "jhkp6615": "Pippa",
+        "pxs260a1": "Sophie",
+        "atm9pv3u": "Eva",
+        "txcwtb29": "Polly",
+        "y7tpxmie": "Isi",
+        "53nyql1t": "Evie",
+        "3zdvqr1u": "Victoria",
+        "8en5sdxw": "Charlotte",
+        "fen95107": "Scarlett",
+        "q7km4orc": "Lyla",
+        "69mrpftg": "Silvie",
+        "o67fogvg": "Leontine",
+        "8va97bh4": "Rosie",
+        "so3amows": "Alice",
+        "b3qo3237": "Isi H",
+        "xixuor3i": "Martha C"
+      }
+    },
     {
       "id": "85itkb4x",
       "date": "2026-11-28",
